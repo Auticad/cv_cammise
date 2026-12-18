@@ -2,14 +2,14 @@
  
 <p align="center">
   <strong>Curriculum vitae interattivo pubblicato su GitHub Pages</strong><br/>
-  Progettista 2D/3D · Sviluppatore autodidatta · Data Analytics<br/><br/>
-  <a href="https://auticad.github.io/cv_cammise">mirror GitHub Pages</a>
+  Data &amp; BI Analyst · Java &amp; AI Developer<br/><br/>
+  <a href="https://auticad.github.io/cv_cammise">CV su GitHub Pages</a> · <a href="https://auticad.github.io/CV-Portfolio-Web/">Portfolio</a>
 </p>
 ---
  
 ## Panoramica
  
-CV personale di Pietro Cammise, pubblicato come sito statico su GitHub Pages Costruito interamente in HTML e CSS — nessun framework, nessuna dipendenza esterna.
+CV personale di Pietro Cammise, pubblicato come sito statico su GitHub Pages: una pagina HTML e CSS, senza framework né dipendenze, che mostra il CV in PDF e ne permette il download.
  
 ---
  
@@ -30,7 +30,8 @@ CV personale di Pietro Cammise, pubblicato come sito statico su GitHub Pages Cos
 ```
 cv_cammise/
 ├── docs/                   # Sorgente del sito pubblicato su GitHub Pages
-│   └── index.html          # CV interattivo principale
+│   ├── index.html          # pagina con il visualizzatore del CV
+│   └── CV_Pietro_Cammise.pdf  # CV aggiornato
 ├── .github/
 │   └── workflows/          # Pipeline di deploy automatico
 ├── .nojekyll               # Disabilita Jekyll — serve file statici puri
@@ -43,10 +44,12 @@ cv_cammise/
  
 | Area | Dettaglio |
 |---|---|
+| Data & BI | Power BI · DAX · SQL (MySQL, PostgreSQL, SQL Server) · Python · Microsoft Fabric |
+| Sviluppo Java | Java 21 · Spring Boot · Spring Security · JUnit · Testcontainers · React |
+| AI applicata | Spring AI · tool calling · RAG con pgvector e Qdrant · OpenAI e Claude |
+| Automazione e deploy | Docker Compose · GitHub Actions · n8n · VPS Linux con Caddy |
+| Formazione recente | Sviluppatore Java e Agentic AI (240 ore, dicembre 2026) |
 | Progettazione 2D/3D | AutoCAD · Revit Architettura · Fusion 360 · Inventor |
-| Data Analytics | Python · SQL Server · Power BI Desktop & Service · DAX |
-| Sviluppo backend | Django · Flask · SQLAlchemy 2.x |
-| Automazione | Docker · Docker Compose · Poetry · GitHub Actions |
 | Certificazioni | Autodesk Certified User — AutoCAD (Certiport, 2023) · Coursera Power BI |
  
 ---
@@ -74,9 +77,10 @@ Ogni push su `main` aggiorna automaticamente il sito live tramite GitHub Actions
  
 | Progetto | Descrizione | Link |
 |---|---|---|
+| `CV-Portfolio-Web` | Portfolio con 10 progetti selezionati | [auticad.github.io/CV-Portfolio-Web](https://auticad.github.io/CV-Portfolio-Web/) |
+| `retail-analytics-omnichannel` | Spring Boot, MySQL, React, Power BI, Spring AI | [github.com/Auticad/retail-analytics-omnichannel](https://github.com/Auticad/retail-analytics-omnichannel) |
+| `JobFinder` | Portale di ricerca lavoro con punteggio spiegato | [github.com/Auticad/JobFinder](https://github.com/Auticad/JobFinder) |
 | `portfolio-cammise` | Portfolio 2D/3D — slideshow con 23 tavole | [auticad.github.io/portfolio-cammise](https://auticad.github.io/portfolio-cammise) |
-| `python-data-lab` | Esercizi pratici su Python, T-SQL e Jupyter | [github.com/Auticad/python-data-lab](https://github.com/Auticad/python-data-lab) |
-| `scrapy-books-pipeline` | Web scraping con Scrapy — pipeline dati | [github.com/Auticad/scrapy-books-pipeline](https://github.com/Auticad/scrapy-books-pipeline) |
  
 ---
  
@@ -85,5 +89,7 @@ Ogni push su `main` aggiorna automaticamente il sito live tramite GitHub Actions
 <p align="center">
   <a href="mailto:pietro_cam@hotmail.com">pietro_cam@hotmail.com</a>
   &nbsp;·&nbsp;
-  <a href="https://auticad.github.io/portfolio-cammise">Portfolio 2D/3D</a>
+  <a href="https://auticad.github.io/CV-Portfolio-Web/">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/pietrocammise">LinkedIn</a>
 </p>
