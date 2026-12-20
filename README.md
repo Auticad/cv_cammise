@@ -1,13 +1,15 @@
 # CV Online — Cammise Pietro
  
 <p align="center">
-  <strong>Curriculum vitae interattivo pubblicato su GitHub Pages</strong><br/>
+  <strong>Curriculum vitae online, pubblicato su GitHub Pages</strong><br/>
   Data &amp; BI Analyst · Java &amp; AI Developer<br/><br/>
   <a href="https://auticad.github.io/cv_cammise">CV su GitHub Pages</a> · <a href="https://auticad.github.io/CV-Portfolio-Web/">Portfolio</a>
 </p>
 ---
  
 ## Panoramica
+ 
+> **English summary.** Online CV of Pietro Cammise (Data & BI Analyst · Java & AI Developer): a static HTML/CSS page on GitHub Pages that shows the CV as a PDF and lets visitors download it. No framework, deployed with GitHub Actions.
  
 CV personale di Pietro Cammise, pubblicato come sito statico su GitHub Pages: una pagina HTML e CSS, senza framework né dipendenze, che mostra il CV in PDF e ne permette il download.
  
@@ -68,8 +70,7 @@ python -m http.server 8080 --directory docs
  
 ## Deploy
  
-Il sito è pubblicato tramite **GitHub Pages** con deploy dalla cartella `docs/` del branch `main`. 
-Ogni push su `main` aggiorna automaticamente il sito live tramite GitHub Actions.
+Il sito è pubblicato con **GitHub Pages** tramite il workflow `.github/workflows/deploy.yml`: a ogni push su `main` controlla che `docs/index.html` e il PDF esistano, poi pubblica il contenuto di `docs/`.
  
 ---
  
@@ -80,7 +81,6 @@ Ogni push su `main` aggiorna automaticamente il sito live tramite GitHub Actions
 | `CV-Portfolio-Web` | Portfolio con 10 progetti selezionati | [auticad.github.io/CV-Portfolio-Web](https://auticad.github.io/CV-Portfolio-Web/) |
 | `retail-analytics-omnichannel` | Spring Boot, MySQL, React, Power BI, Spring AI | [github.com/Auticad/retail-analytics-omnichannel](https://github.com/Auticad/retail-analytics-omnichannel) |
 | `JobFinder` | Portale di ricerca lavoro con punteggio spiegato | [github.com/Auticad/JobFinder](https://github.com/Auticad/JobFinder) |
-| `portfolio-cammise` | Portfolio 2D/3D — slideshow con 23 tavole | [auticad.github.io/portfolio-cammise](https://auticad.github.io/portfolio-cammise) |
  
 ---
  
@@ -93,3 +93,9 @@ Ogni push su `main` aggiorna automaticamente il sito live tramite GitHub Actions
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/pietrocammise">LinkedIn</a>
 </p>
+ 
+---
+ 
+## Diritti
+ 
+Il contenuto del CV è © 2026 Pietro Cammise, tutti i diritti riservati. Il repository è pubblico per essere consultato; non è concessa licenza di riuso del testo e del PDF.
